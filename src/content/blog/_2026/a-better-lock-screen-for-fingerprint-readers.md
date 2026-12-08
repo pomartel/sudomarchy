@@ -1,5 +1,5 @@
 ---
-title: "A Better Lock Screen for Fingerprint Readers"
+title: "A Better Omarchy Lock Screen for Fingerprint Readers"
 description: "Visual cues for the Omarchy lock screen and polkit prompt when unlocking with a fingerprint reader."
 pubDatetime: "2026-12-08"
 draft: true

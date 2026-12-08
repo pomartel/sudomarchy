@@ -5,7 +5,7 @@ pubDatetime: "2026-12-08"
 draft: true
 ---
 
-As a long time Mac user, i got acustomed to unlocking my computer with the touch of a finger. This was a must-have when I chose the Lenovo X1 Carbon as my main Omarchy computer.
+As a longtime Mac user, I got accustomed to unlocking my computer with the touch of a finger. This was a must-have when I chose the Lenovo X1 Carbon as my main Omarchy computer.
 
 The great thing is that my fingerprint reader works out of the box with Omarchy. The not so great thing is that my fingerprint gets recognized "most of the time".
 
@@ -17,9 +17,12 @@ The fingerprint icon stays hidden when the reader is not yet ready to scan the f
 
 When the fingerprint is not recognized, the field shakes as it does for a wrong password. No error message or change of color. It's a small and simple visual cue.
 
+The missing error message is on purpose. The fingerprint service reports an unknown finger and a scan it couldn't use in the same way, so a "fingerprint not recognized" message would sometimes be wrong.
 
 [animated gif]
 
-The polkit (sudo) works just the same, except that the fingerprint icon is greyed out until the fingerprint reader is  ready.
+The polkit authentication dialog shakes the same way. The difference is that its fingerprint icon is never hidden: it stays greyed out whenever the reader is not ready.
 
-If you want to try it today, you can point your agent to the PR #22292 and ask it to clone and modify the Omarchy lock and polkit services with the content of the PR.
+The PR is not merged yet. If you want to try it today, you can point your agent to [PR #22292](https://github.com/omacom/omarchy/pull/22292) and ask it to clone the Omarchy lock and polkit plugins with `omarchy plugin clone`, then apply the content of the PR to the clones.
+
+Keep in mind that a cloned plugin no longer receives Omarchy updates, so remove the clones once the PR ships.

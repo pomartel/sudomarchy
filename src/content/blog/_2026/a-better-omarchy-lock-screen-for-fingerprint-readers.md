@@ -5,13 +5,13 @@ pubDatetime: "2026-12-08"
 draft: true
 ---
 
-As a longtime Mac user, I got accustomed to unlocking my computer with the touch of a finger. This was a must-have when I chose the Lenovo X1 Carbon as my main Omarchy computer.
+As a longtime Mac user, I got accustomed to unlocking my computer with the touch of a finger. This was a must-have when I chose the [Lenovo X1 Carbon](https://www.lenovo.com/us/en/p/laptops/thinkpad/thinkpadx1/thinkpad-x1-carbon-gen-13-aura-edition-14-inch-intel/len101t0114) as my main Omarchy computer.
 
 The great thing is that my fingerprint reader works out of the box with Omarchy. The not so great thing is that my fingerprint gets recognized "most of the time".
 
 With the current version of Omarchy (4.6), there is no visual feedback when a fingerprint is not recognized as there is with a wrong password. Was the fingerprint reader not ready? Did it not recognize my finger? Who knows!
 
-That's why I submitted a PR to the Omarchy repo to add some cues when unlocking the computer with a fingerprint.
+That's why I submitted [a PR](https://github.com/omacom/omarchy/pull/22292) to the Omarchy repo to add some cues when unlocking the computer with a fingerprint.
 
 The fingerprint icon stays hidden when the reader is not yet ready to scan the finger.
 

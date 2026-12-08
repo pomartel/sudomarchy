@@ -19,7 +19,7 @@ When the fingerprint is not recognized, the field shakes as it does for a wrong 
 
 The missing error message is on purpose. The fingerprint service reports an unknown finger and a scan it couldn't use in the same way, so a "fingerprint not recognized" message would sometimes be wrong.
 
-[animated gif]
+![Omarchy lock screen password field: the fingerprint icon fades in when the reader is ready, then the field shakes on a rejected fingerprint](omarchy-lock-fingerprint-shake.gif)
 
 The polkit authentication dialog shakes the same way. The difference is that its fingerprint icon is never hidden: it stays greyed out whenever the reader is not ready.
 

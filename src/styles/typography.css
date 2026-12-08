@@ -7,6 +7,10 @@
   .prose a {
     @apply break-words hover:!text-accent;
   }
+  /* Opt out of the default image border: wrap the image in <div class="no-border">. */
+  .prose .no-border img {
+    border-width: 0;
+  }
   .prose th,
   .prose td {
     @apply px-3 py-2 align-top;

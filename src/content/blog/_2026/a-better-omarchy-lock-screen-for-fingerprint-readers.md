@@ -2,6 +2,8 @@
 title: "A Better Omarchy Lock Screen for Fingerprint Readers"
 description: "Visual cues for the Omarchy lock screen and polkit prompt when unlocking with a fingerprint reader."
 pubDatetime: "2026-12-08"
+ogImage: a-better-omarchy-lock-screen-for-fingerprint-readers.png
+ogImageAlt: "Fingerprint icon on a purple background"
 draft: true
 ---
 

@@ -5,7 +5,7 @@ pubDatetime: "2026-12-13"
 draft: true
 heroImage: a-chatgpt-dot-plugin-for-your-omarchy-bar.png
 heroImagePosition: "top"
-heroImageAlt: "The Dot Companion panel open under the Omarchy bar, with the Dot's pet above a conversation and a reply on its way"
+heroImageAlt: "Dot Companion: your ChatGPT Dot, on the Omarchy bar. Its panel is open under the bar, with the Dot's pet above a conversation and a reply on its way"
 ogImage: a-chatgpt-dot-plugin-for-your-omarchy-bar.png
 ---
 

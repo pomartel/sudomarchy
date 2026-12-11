@@ -4,6 +4,7 @@ description: "Chat with your ChatGPT Dot from the Omarchy bar, and dictate to it
 pubDatetime: "2026-12-11"
 draft: true
 heroImage: a-chatgpt-dot-plugin-for-your-omarchy-bar.png
+heroImagePosition: "top"
 heroImageAlt: "The Dot Companion panel open under the Omarchy bar, with the Dot's avatar above a conversation"
 ogImage: a-chatgpt-dot-plugin-for-your-omarchy-bar.png
 ---

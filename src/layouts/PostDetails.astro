@@ -32,6 +32,7 @@ const {
   timezone,
   hideEditPost,
   heroImage,
+  heroImagePosition,
 } = post.data;
 
 const { Content } = await render(post);
@@ -120,6 +121,7 @@ const { prevPost, nextPost } = getAdjacentPosts(posts, post);
               width={1200}
               height={675}
               class="mb-8 aspect-video w-full rounded-md object-cover"
+              style={heroImagePosition ? `object-position: ${heroImagePosition}` : undefined}
               loading="lazy"
               decoding="async"
             />
@@ -128,6 +130,7 @@ const { prevPost, nextPost } = getAdjacentPosts(posts, post);
               src={resolvedHeroImage.url}
               alt={heroImageAlt || title}
               class="mb-8 aspect-video w-full rounded-md object-cover"
+              style={heroImagePosition ? `object-position: ${heroImagePosition}` : undefined}
               loading="lazy"
             />
           ))

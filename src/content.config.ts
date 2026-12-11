@@ -37,6 +37,7 @@ const blog = defineCollection({
       ogImageAlt: z.string().optional(),
       heroImage: imagePath.or(z.string()).optional(),
       heroImageAlt: z.string().optional(),
+      heroImagePosition: z.string().optional(),
       description: z.string(),
       canonicalURL: z.string().optional(),
       hideEditPost: z.boolean().optional(),

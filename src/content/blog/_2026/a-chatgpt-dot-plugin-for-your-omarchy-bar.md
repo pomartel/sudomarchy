@@ -17,7 +17,7 @@ The plugin panel looks and works just like the phone app. It's a chat window whe
 
 Here is what it looks like: first a question asked out loud, then one typed in the panel.
 
-<video controls playsinline preload="metadata" style="width: 100%; border-radius: 12px;">
+<video controls playsinline preload="metadata" poster="/assets/video/2026/a-chatgpt-dot-plugin-for-your-omarchy-bar/poster.jpg" style="width: 100%; border-radius: 12px;">
   <source src="/assets/video/2026/a-chatgpt-dot-plugin-for-your-omarchy-bar/demo.mp4" type="video/mp4" />
   Your browser does not support the video tag.
 </video>

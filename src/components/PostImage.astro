@@ -1,0 +1,19 @@
+---
+import type { HTMLAttributes } from "astro/types";
+import { resolveContentImage, type ContentImageInput } from "@/utils/resolveContentImage";
+
+type Props = HTMLAttributes<"img"> & {
+  src: string;
+  alt: string;
+  lightImage?: ContentImageInput;
+};
+
+const { src, lightImage, class: className, ...attributes } = Astro.props;
+const light = resolveContentImage(lightImage);
+const lightSrc = light.kind === "asset" ? light.asset.src : light.kind === "url" ? light.url : undefined;
+---
+
+{lightSrc && (
+  <img {...attributes} src={lightSrc} class:list={[className, "dark:hidden"]} />
+)}
+<img {...attributes} src={src} class:list={[className, lightSrc && "hidden dark:block"]} />

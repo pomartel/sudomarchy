@@ -6,6 +6,7 @@ import Datetime from "@/components/Datetime.astro";
 import EditPost from "@/components/EditPost.astro";
 import Footer from "@/components/Footer.astro";
 import Header from "@/components/Header.astro";
+import PostImage from "@/components/PostImage.astro";
 import { SITE } from "@/config";
 import Layout from "@/layouts/Layout.astro";
 import { getAdjacentPosts } from "@/utils/getAdjacentPosts.js";
@@ -113,27 +114,19 @@ const { prevPost, nextPost } = getAdjacentPosts(posts, post);
     </div>
     <article id="article" class="mx-auto prose mt-6 max-w-3xl">
       {
-        resolvedHeroImage.kind !== "none" &&
-          (resolvedHeroImage.kind === "asset" ? (
-            <img
-              src={resolvedHeroImage.asset.src}
-              alt={heroImageAlt || title}
-              width={1200}
-              height={675}
-              class="mb-8 aspect-video w-full rounded-md object-cover"
-              style={heroImagePosition ? `object-position: ${heroImagePosition}` : undefined}
-              loading="lazy"
-              decoding="async"
-            />
-          ) : (
-            <img
-              src={resolvedHeroImage.url}
-              alt={heroImageAlt || title}
-              class="mb-8 aspect-video w-full rounded-md object-cover"
-              style={heroImagePosition ? `object-position: ${heroImagePosition}` : undefined}
-              loading="lazy"
-            />
-          ))
+        resolvedHeroImage.kind !== "none" && (
+          <PostImage
+            src={resolvedHeroImage.kind === "asset" ? resolvedHeroImage.asset.src : resolvedHeroImage.url}
+            lightImage={post.data.heroImageLight}
+            alt={heroImageAlt || title}
+            width={resolvedHeroImage.kind === "asset" ? 1200 : undefined}
+            height={resolvedHeroImage.kind === "asset" ? 675 : undefined}
+            class="mb-8 aspect-video w-full rounded-md object-cover"
+            style={heroImagePosition ? `object-position: ${heroImagePosition}` : undefined}
+            loading="lazy"
+            decoding="async"
+          />
+        )
       }
       <Content />
     </article>

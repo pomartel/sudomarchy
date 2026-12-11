@@ -7,6 +7,7 @@ import {
 } from "@/utils/resolveContentImage";
 import { slugifyStr } from "@/utils/slugify";
 import Datetime from "./Datetime.astro";
+import PostImage from "./PostImage.astro";
 
 export interface Props extends CollectionEntry<"blog"> {
   variant?: "h2" | "h3";
@@ -51,27 +52,16 @@ const headerProps = {
           href={getPath(id, filePath)}
           class="flex-shrink-0 hidden sm:block group"
         >
-          {resolvedCardImage.kind === "asset" ? (
-            <img
-              src={resolvedCardImage.asset.src}
-              alt={title}
-              width={140}
-              height={79}
-              class="rounded shadow-sm transition-all duration-200 group-hover:shadow-md group-hover:scale-105 object-cover"
-              loading="lazy"
-              decoding="async"
-            />
-          ) : (
-            <img
-              src={resolvedCardImage.url}
-              alt={title}
-              width={140}
-              height={79}
-              class="rounded shadow-sm transition-all duration-200 group-hover:shadow-md group-hover:scale-105 object-cover"
-              loading="lazy"
-              decoding="async"
-            />
-          )}
+          <PostImage
+            src={resolvedCardImage.kind === "asset" ? resolvedCardImage.asset.src : resolvedCardImage.url}
+            lightImage={data.heroImageLight}
+            alt={title}
+            width={140}
+            height={79}
+            class="rounded shadow-sm transition-all duration-200 group-hover:shadow-md group-hover:scale-105 object-cover"
+            loading="lazy"
+            decoding="async"
+          />
         </a>
       )}
       <p class="opacity-80 flex-1">{description}</p>

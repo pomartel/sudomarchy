@@ -23,7 +23,7 @@ Here is what it looks like: first a question asked out loud, then one typed in t
 To install the plugin:
 
 ```sh
-omarchy plugin add https://github.com/pomartel/dot-companion.git --enable
+omarchy plugin add https://github.com/pomartel/omarchy-dot-companion.git --enable
 ```
 
 Then add a dictation shortcut to `~/.config/hypr/bindings.lua`:
@@ -36,4 +36,4 @@ Press it once to start talking and again to send. If the panel is open, the text
 
 One thing to keep in mind: the plugin is not made or endorsed by OpenAI. It uses the same private interface as the ChatGPT web app, which can change without notice. There is no guarantee that this will keep working in the future.
 
-If you want to bring your Dot companion to Omarchy, give [the plugin](https://github.com/pomartel/dot-companion) a try. PRs are welcome!
+If you want to bring your Dot companion to Omarchy, give [the plugin](https://github.com/pomartel/omarchy-dot-companion) a try. PRs are welcome!

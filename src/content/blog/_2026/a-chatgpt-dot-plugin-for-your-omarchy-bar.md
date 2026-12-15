@@ -15,7 +15,7 @@ The plugin panel looks and works just like the phone app. It's a chat window whe
 
 **The killer feature is that you can assign a Hyprland shortcut to call your Dot or dictate from anywhere.** The reply opens in the panel or as a system notification.
 
-Here’s a little demo. I dictate “Give me a color for the sun,” then type “And for the sky?” in the panel.
+Here’s how I use Dot Companion and set up my shortcuts.
 
 <video controls playsinline preload="metadata" poster="/assets/video/2026/a-chatgpt-dot-plugin-for-your-omarchy-bar/poster.jpg" style="width: 100%; border-radius: 12px;">
   <source src="/assets/video/2026/a-chatgpt-dot-plugin-for-your-omarchy-bar/demo.mp4" type="video/mp4" />

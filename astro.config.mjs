@@ -17,6 +17,7 @@ import kebabcase from "lodash.kebabcase";
 import remarkCollapse from "remark-collapse";
 import remarkAlert from "remark-github-blockquote-alert";
 import remarkToc from "remark-toc";
+import { isListed } from "./src/utils/publication.js";
 import { SITE } from "./src/config";
 import { remarkDefaultImagePaths } from "./src/utils/remarkDefaultImagePaths.js";
 import { transformerFileName } from "./src/utils/transformers/fileName";
@@ -57,7 +58,7 @@ const blogEntries = collectFiles(blogDir)
   .map(filePath => {
     const { data } = matter(readFileSync(filePath, "utf8"));
 
-    if (data.draft) {
+    if (!isListed(data)) {
       return undefined;
     }
 
@@ -104,7 +105,10 @@ for (const entry of blogEntries) {
 }
 
 /** @param {string} page */
-const sitemapFilter = page => normalizePathname(new URL(page).pathname) !== "/search";
+const sitemapFilter = page => {
+  const path = normalizePathname(new URL(page).pathname);
+  return path !== "/search" && (!path.startsWith("/posts/") || sitemapLastmodByPathname.has(path));
+};
 
 /** @param {import("@astrojs/sitemap").SitemapItem} item */
 const sitemapSerialize = item => {
@@ -151,6 +155,7 @@ export default defineConfig({
     }),
   ],
   vite: {
+    build: { assetsInlineLimit: 0 },
     resolve: {
       alias: {
         "@": "/src",

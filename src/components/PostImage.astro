@@ -1,19 +1,52 @@
 ---
-import type { HTMLAttributes } from "astro/types";
-import { resolveContentImage, type ContentImageInput } from "@/utils/resolveContentImage";
+import { Image } from "astro:assets";
+import {
+  type ContentImageInput,
+  type ResolvedContentImage,
+  resolveContentImage,
+} from "@/utils/resolveContentImage";
 
-type Props = HTMLAttributes<"img"> & {
-  src: string;
-  alt: string;
+interface Props {
+  image: ResolvedContentImage;
   lightImage?: ContentImageInput;
-};
+  alt: string;
+  thumbnail?: boolean;
+  class: string;
+  style?: string;
+}
 
-const { src, lightImage, class: className, ...attributes } = Astro.props;
+const { image, lightImage, thumbnail, class: className, ...attrs } = Astro.props;
 const light = resolveContentImage(lightImage);
-const lightSrc = light.kind === "asset" ? light.asset.src : light.kind === "url" ? light.url : undefined;
+const variants = [
+  { source: light, visibility: "dark:hidden" },
+  { source: image, visibility: light.kind !== "none" && "hidden dark:block" },
+];
+const loading = thumbnail ? "lazy" : "eager";
 ---
 
-{lightSrc && (
-  <img {...attributes} src={lightSrc} class:list={[className, "dark:hidden"]} />
-)}
-<img {...attributes} src={src} class:list={[className, lightSrc && "hidden dark:block"]} />
+{variants.map(({ source, visibility }) => {
+  const classes = [className, visibility];
+  if (source.kind === "none") return null;
+  if (source.kind === "url") {
+    return <img {...attrs} src={source.url} class:list={classes} loading={loading} decoding="async" />;
+  }
+  const { asset } = source;
+  const width = Math.min(asset.width, thumbnail ? 140 : 768);
+  const widths = (thumbnail ? [140, 280] : [384, 640, 768, 1152, 1536])
+    .map(w => Math.min(w, asset.width));
+  return (
+    <Image
+      {...attrs}
+      src={asset}
+      class:list={classes}
+      format="webp"
+      quality={85}
+      layout="none"
+      width={width}
+      widths={[...new Set(widths)]}
+      sizes={thumbnail ? "140px" : "(max-width: 800px) calc(100vw - 2rem), 768px"}
+      loading={loading}
+      decoding="async"
+    />
+  );
+})}

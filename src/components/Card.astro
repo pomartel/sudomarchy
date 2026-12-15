@@ -53,14 +53,11 @@ const headerProps = {
           class="flex-shrink-0 hidden sm:block group"
         >
           <PostImage
-            src={resolvedCardImage.kind === "asset" ? resolvedCardImage.asset.src : resolvedCardImage.url}
+            image={resolvedCardImage}
             lightImage={data.heroImageLight}
             alt={title}
-            width={140}
-            height={79}
-            class="rounded shadow-sm transition-all duration-200 group-hover:shadow-md group-hover:scale-105 object-cover"
-            loading="lazy"
-            decoding="async"
+            thumbnail
+            class="w-[140px] aspect-video rounded shadow-sm transition-all duration-200 group-hover:shadow-md group-hover:scale-105 object-cover"
           />
         </a>
       )}

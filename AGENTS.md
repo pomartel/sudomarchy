@@ -48,7 +48,7 @@ The static site uses Astro, TypeScript, and Tailwind CSS, based on AstroPaper.
 - Preserve the publication date and use `modDatetime` for substantial updates. Change `draft` or `unlisted` only when the request calls for it.
 - `draft: true` excludes a post from production. `unlisted: true` hides it from listings and RSS but leaves its page accessible; it does not provide access control.
 - Directories prefixed with `_` are omitted from URLs: `_2026/colour-the-cat.md` becomes `/posts/colour-the-cat`. Avoid duplicate filenames across years and preserve published URLs. Add a redirect in `vercel.json` if a rename is necessary.
-- A future publication date filters production listings through `postFilter.ts`, but does not prevent page generation. It is not equivalent to marking a post as a draft.
+- Future posts are excluded from production until a build runs at or after publication time. Unlisted pages are excluded from the sitemap and search index.
 - Put new post images in `src/assets/images/`. Markdown references such as `![Alternative text](image.png)` resolve from that directory, as do `heroImage: image.png` and `ogImage: image.png`. Provide appropriate alternative text.
 - Paths starting with `/` refer to files in `public/`; explicit relative paths and remote URLs are also supported. Update all references when moving existing media.
 - Preserve code fence languages, the `file=...` attribute, and Shiki annotations (`[!code ++]`, `[!code --]`, `[!code highlight]`). The `code-block-highlights.md` draft contains examples.
@@ -75,5 +75,3 @@ that would change files outside the task's scope.
 Do not update dependencies for a simple content edit. When an update is requested,
 check versions with `npm outdated` and `npm view <package> version`, target the
 latest compatible stable releases, and do not downgrade to work around an error.
-Some declared scripts (`deploy`, `add-source-metadata`, `remove-tags`) reference
-missing files; do not recommend them as working commands.

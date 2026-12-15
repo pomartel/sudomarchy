@@ -17,7 +17,6 @@ interface Site {
   ogImage: string;
   lightAndDarkMode: boolean;
   postPerIndex: number;
-  scheduledPostMargin: number;
   editPost: {
     enabled: boolean;
     text: string;
@@ -41,7 +40,6 @@ export const SITE: Site = {
   ogImage: "avatar.jpg",
   lightAndDarkMode: true,
   postPerIndex: 5,
-  scheduledPostMargin: 15 * 60 * 1000,
   editPost: {
     enabled: false,
     text: "Edit on GitHub",

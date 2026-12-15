@@ -11,7 +11,7 @@ _Update (2026-06-15): Sherlock-confetti is [now available in the AUR](https://gi
 
 _Update (2026-10-01): The shortcut below now uses Omarchy Quattro's Lua configuration._
 
-<video controls autoplay playsinline loop muted preload="metadata" style="width: 100%; border-radius: 12px;">
+<video controls data-autoplay playsinline loop muted preload="none" poster="/assets/video/2026/throw-confetti/poster.webp" style="width: 100%; border-radius: 12px;">
   <source src="/assets/video/2026/throw-confetti/confetti.mp4" type="video/mp4" />
   Your browser does not support the video tag.
 </video>

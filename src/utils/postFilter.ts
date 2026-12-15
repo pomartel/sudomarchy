@@ -1,10 +1,6 @@
 import type { CollectionEntry } from "astro:content";
-import { SITE } from "@/config";
+import { isListed } from "./publication.js";
 
-const postFilter = ({ data }: CollectionEntry<"blog">) => {
-  const isPublishTimePassed =
-    Date.now() > new Date(data.pubDatetime).getTime() - SITE.scheduledPostMargin;
-  return !data.draft && !data.unlisted && (import.meta.env.DEV || isPublishTimePassed);
-};
-
-export default postFilter;
+export default function postFilter({ data }: CollectionEntry<"blog">) {
+  return import.meta.env.DEV ? !data.draft && !data.unlisted : isListed(data);
+}

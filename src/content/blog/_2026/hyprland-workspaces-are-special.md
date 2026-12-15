@@ -7,7 +7,7 @@ ogImageAlt: "Spotify open in a centered Hyprland special workspace over a dimmed
 modDatetime: 2026-10-01
 ---
 
-<video controls autoplay playsinline loop muted preload="metadata" style="width: 100%; border-radius: 12px;">
+<video controls data-autoplay playsinline loop muted preload="none" poster="/assets/video/2026/hyprland-workspaces-are-special/poster.webp" style="width: 100%; border-radius: 12px;">
   <source src="/assets/video/2026/hyprland-workspaces-are-special/special-workspaces.mp4" type="video/mp4" />
   Your browser does not support the video tag.
 </video>

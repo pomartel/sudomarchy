@@ -3,7 +3,7 @@ import { ClientRouter } from "astro:transitions";
 import { SITE } from "@/config";
 import "@/styles/global.css";
 import Analytics from "@/components/Analytics.astro";
-import toggleTheme from "@/scripts/toggle-theme.js?raw";
+import toggleTheme from "@/scripts/toggle-theme.js?url";
 
 const googleSiteVerification = import.meta.env.PUBLIC_GOOGLE_SITE_VERIFICATION;
 
@@ -17,6 +17,7 @@ export interface Props {
   canonicalURL?: string;
   pubDatetime?: Date;
   modDatetime?: Date | null;
+  noindex?: boolean;
   scrollSmooth?: boolean;
 }
 
@@ -30,17 +31,25 @@ const {
   canonicalURL = new URL(Astro.url.pathname, Astro.url),
   pubDatetime,
   modDatetime,
+  noindex,
   scrollSmooth = false,
 } = Astro.props;
 
 const socialImageURL = new URL(ogImage, Astro.url);
 
+const pageTypes: Record<string, string> = {
+  "/": "WebSite",
+  "/about": "AboutPage",
+  "/posts": "CollectionPage",
+  "/search": "SearchResultsPage",
+};
 const structuredData = {
   "@context": "https://schema.org",
-  "@type": "BlogPosting",
-  headline: `${title}`,
+  "@type": pubDatetime ? "BlogPosting" : (pageTypes[Astro.url.pathname] ?? "WebPage"),
+  url: canonicalURL,
+  ...(pubDatetime ? { headline: title } : { name: title }),
   image: `${socialImageURL}`,
-  datePublished: `${pubDatetime?.toISOString()}`,
+  datePublished: pubDatetime?.toISOString(),
   ...(modDatetime && { dateModified: modDatetime.toISOString() }),
   author: [
     {
@@ -63,6 +72,7 @@ const structuredData = {
     <meta name="generator" content={Astro.generator} />
 
     <!-- General Meta Tags -->
+    {noindex && <meta name="robots" content="noindex" />}
     <title>{title}</title>
     <meta name="title" content={title} />
     <meta name="description" content={description} />
@@ -105,7 +115,7 @@ const structuredData = {
     <script
       type="application/ld+json"
       is:inline
-      set:html={JSON.stringify(structuredData)}
+      set:html={JSON.stringify(structuredData).replaceAll("<", "\\u003c")}
     />
 
     <!-- Enable RSS feed auto-discovery  -->
@@ -133,11 +143,7 @@ const structuredData = {
 
     <ClientRouter />
 
-    <script is:inline set:html={toggleTheme} />
-
-
-    <!-- Twitter Widget Script -->
-    <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+    <script is:inline src={toggleTheme}></script>
   </head>
   <body>
     <slot />

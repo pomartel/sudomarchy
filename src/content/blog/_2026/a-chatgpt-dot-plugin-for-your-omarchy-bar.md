@@ -1,8 +1,7 @@
 ---
 title: "Dot Companion: Your ChatGPT Dot on Omarchy"
 description: "Chat with your ChatGPT Dot from the Omarchy bar, and dictate to it from anywhere with a Hyprland shortcut."
-pubDatetime: "2026-12-13"
-draft: true
+pubDatetime: "2026-12-15"
 heroImage: a-chatgpt-dot-plugin-for-your-omarchy-bar.png
 heroImageLight: a-chatgpt-dot-plugin-for-your-omarchy-bar-light.png
 heroImagePosition: "top"
@@ -14,7 +13,7 @@ My little Dot is called Dac, short for *d’accord*, the French equivalent of �
 
 The plugin panel looks and works just like the phone app. It's a chat window where you can send text, files, images or take a screenshot.
 
-**The killer feature is that you can assign a Hyprland shortcut to dictate to your Dot from anywhere.** The reply opens in the panel or as a system notification.
+**The killer feature is that you can assign a Hyprland shortcut to call your Dot or dictate from anywhere.** The reply opens in the panel or as a system notification.
 
 Here’s a little demo. I dictate “Give me a color for the sun,” then type “And for the sky?” in the panel.
 
@@ -25,7 +24,7 @@ Here’s a little demo. I dictate “Give me a color for the sun,” then type �
 
 You’ll need a ChatGPT account with a Dot and [Codex](https://developers.openai.com/codex/cli) signed in with that same account. For voice input, you’ll also need to set up dictation in Omarchy under **Setup → Defaults → Dictation**.
 
-To install the plugin:
+To install [the plugin](https://plugins.omarchy.org/plugin.html?id=pomartel.dot-companion):
 
 ```sh
 omarchy plugin add https://github.com/pomartel/omarchy-dot-companion.git --enable
@@ -33,4 +32,4 @@ omarchy plugin add https://github.com/pomartel/omarchy-dot-companion.git --enabl
 
 One thing to keep in mind: the plugin is not made or endorsed by OpenAI. It uses the same private interface as the ChatGPT web app, which can change without notice. There is no guarantee that this will keep working in the future.
 
-If you want to bring your Dot companion to Omarchy, give [the plugin](https://github.com/pomartel/omarchy-dot-companion) a try. PRs are welcome!
+If you want to bring your Dot companion to Omarchy, give the plugin a try. [PRs are welcome!](https://github.com/pomartel/omarchy-dot-companion)

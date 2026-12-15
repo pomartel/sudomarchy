@@ -17,8 +17,8 @@ The plugin panel looks and works just like the phone app. It's a chat window whe
 
 Here’s how I use Dot Companion and set up my shortcuts.
 
-<video controls playsinline preload="metadata" poster="/assets/video/2026/a-chatgpt-dot-plugin-for-your-omarchy-bar/poster.jpg" style="width: 100%; border-radius: 12px;">
-  <source src="/assets/video/2026/a-chatgpt-dot-plugin-for-your-omarchy-bar/demo.mp4" type="video/mp4" />
+<video controls playsinline preload="metadata" poster="/assets/video/2026/a-chatgpt-dot-plugin-for-your-omarchy-bar/walkthrough.jpg" style="width: 100%; border-radius: 12px;">
+  <source src="/assets/video/2026/a-chatgpt-dot-plugin-for-your-omarchy-bar/walkthrough.mp4" type="video/mp4" />
   Your browser does not support the video tag.
 </video>
 

@@ -1,5 +1,5 @@
 ---
-title: "How to Switch to Omarchy and Keep Your Apple Services"
+title: "How I switched to Omarchy and kept iMessage, Reminders, Photos and AirDrop (no Mac required)"
 description: "How I use iMessage, Reminders, Photos and my iPhone camera on Omarchy and with my AI agent, without a Mac."
 pubDatetime: "2026-12-17"
 ogImage: apple-services-blueferry.png

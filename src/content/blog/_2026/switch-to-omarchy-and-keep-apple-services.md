@@ -3,8 +3,8 @@ title: "How to Switch to Omarchy and Keep Your Apple Services"
 description: "How I use iMessage, Reminders, Photos and my iPhone camera on Omarchy and with my AI agents, without a Mac."
 pubDatetime: "2026-12-17"
 draft: true
-ogImage: apple-services-quick-message.jpg
-ogImageAlt: "A quick message window with a contact picker, a short message and a Send button, over an Omarchy wallpaper"
+ogImage: apple-services-blueferry.png
+ogImageAlt: "BlueFerry on Omarchy: an iMessage conversation next to the open bar panel with two unread messages"
 ---
 
 After 15+ years of using a Mac and an iPhone, I am knee-deep in the Apple ecosystem. I never saw this as an issue until I ditched my Mac to go full-time [Omarchy](https://omarchy.org). Apple services are notorious for working only on Apple hardware, so I had to do some gymnastics to make them available on Omarchy and to my AI agents.
@@ -17,9 +17,9 @@ This was the trickiest of them all! Almost all solutions require a Mac acting as
 
 BlueFerry has a nice little [bar plugin](https://github.com/erikwb/omarchy-blueferry) and its own CLI, so your agents can send and receive messages on your behalf. I also created my own little quick message window around it to text my most frequent contacts.
 
-![My quick message window, with a contact picker, a short message and a Send button.](apple-services-quick-message.jpg)
+![BlueFerry's message window next to its open bar panel, which lists unread messages with quick reply fields.](apple-services-blueferry.png)
 
-<figcaption>My quick message window, built around BlueFerry.</figcaption>
+<figcaption>BlueFerry and its bar plugin, with made-up conversations.</figcaption>
 
 ## Reminders
 

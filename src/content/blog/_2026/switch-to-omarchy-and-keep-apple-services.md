@@ -25,7 +25,7 @@ BlueFerry has a nice little [bar plugin](https://github.com/erikwb/omarchy-bluef
 
 I mostly switched to [Todoist](https://www.todoist.com) and [Carmine's plugin](https://github.com/crmne/omatasks) for my todos, but I still use iCloud Reminders for the convenience of Siri. Apple provides a decent but limited and slow [web app](https://www.icloud.com/reminders) for it.
 
-I used the same private API as the web app to create [my own little CLI](https://github.com/pomartel/icloud-reminders), built on top of [pyicloud](https://github.com/timlaing/pyicloud). My agents can use it to manage my reminders. I haven't needed a bar plugin yet, but that would surely be possible.
+I use the [pyicloud](https://github.com/timlaing/pyicloud) CLI, which relies on the same private API as the web app, so my agents can manage my reminders. I haven't needed a bar plugin yet, but that would surely be possible.
 
 ![The OmaTasks panel open under the Omarchy bar, listing today's Todoist tasks.](apple-services-omatasks.png)
 

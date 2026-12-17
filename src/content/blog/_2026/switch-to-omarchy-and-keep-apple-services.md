@@ -7,7 +7,7 @@ ogImage: apple-services-blueferry.png
 ogImageAlt: "BlueFerry on Omarchy: an iMessage conversation next to the open bar panel with two unread messages"
 ---
 
-After 15+ years of using a Mac and an iPhone, I am knee-deep in the Apple ecosystem. I never saw this as an issue until I ditched my Mac to go full-time [Omarchy](https://omarchy.org). Apple services are notorious for working only on Apple hardware, so I had to do some gymnastics to make them available on Omarchy and to my AI agents.
+After 15+ years of using a Mac and an iPhone, I am knee-deep in the Apple ecosystem. I never saw this as an issue until I ditched my Mac to go full-time [Omarchy](https://omarchy.org). Apple services are notorious for working only on Apple hardware, so I had to do some gymnastics to make them available on Omarchy and to my AI agent.
 
 Below is how I use each Apple service on Omarchy and, where it makes sense, with [my AI agent](/posts/a-chatgpt-dot-plugin-for-your-omarchy-bar). Note that I didn't want to buy and configure a Mac Mini to act as a server. This would probably be the most reliable solution for full compatibility, but it adds the overhead of managing yet another machine, and I already have enough of those!
 
@@ -15,7 +15,7 @@ Below is how I use each Apple service on Omarchy and, where it makes sense, with
 
 This was the trickiest of them all! Almost all solutions require a Mac acting as a relay for your messages. I recently discovered [BlueFerry](https://github.com/erikwb/blueferry), which makes your messages available on Linux. The main drawback is that your iPhone needs to be connected through Bluetooth. Since my phone is always in my pocket and auto-connects to the computer, this is really not much of an issue.
 
-BlueFerry has a nice little [bar plugin](https://github.com/erikwb/omarchy-blueferry) and its own CLI, so your agents can send and receive messages on your behalf. I also created my own little quick message window around it to text my most frequent contacts.
+BlueFerry has a nice little [bar plugin](https://github.com/erikwb/omarchy-blueferry) and its own CLI, so your agent can send and receive messages on your behalf. I also created my own little quick message window around it to text my most frequent contacts.
 
 ![BlueFerry's message window next to its open bar panel, which lists unread messages with quick reply fields.](apple-services-blueferry.png)
 
@@ -54,5 +54,7 @@ For that, you need the free [DroidCam app](https://apps.apple.com/us/app/droidca
 ## All the other stuff...
 
 I was never a big user of Notes and quickly switched to [Obsidian](https://obsidian.md). I also use Gmail and Google Calendar, so emails and calendars weren't an issue for me switching to Omarchy. If you use Apple's Notes, Mail or Calendar, the [pyicloud](https://github.com/timlaing/pyicloud) CLI mentioned above can be an interesting solution.
+
+And if you have AirPlay speakers, I also wrote about [how to stream audio to them from Omarchy](/posts/stream-audio-to-airplay).
 
 What else keeps you from making the switch to Omarchy full-time? How have you replaced or adapted the Apple services you use every day to fit your Omarchy and AI workflows?

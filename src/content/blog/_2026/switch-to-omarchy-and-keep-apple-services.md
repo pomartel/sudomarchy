@@ -3,10 +3,8 @@ title: "How to Switch to Omarchy and Keep Your Apple Services"
 description: "How I use iMessage, Reminders, Photos and my iPhone camera on Omarchy and with my AI agents, without a Mac."
 pubDatetime: "2026-12-17"
 draft: true
-heroImage: switch-to-omarchy-and-keep-apple-services.png
-heroImageLight: switch-to-omarchy-and-keep-apple-services-light.png
-heroImageAlt: "A phone with messages, reminders, photos and camera icons, linked to an Omarchy desktop showing the same four apps in tiled windows"
-ogImage: switch-to-omarchy-and-keep-apple-services.png
+ogImage: apple-services-quick-message.jpg
+ogImageAlt: "A quick message window with a contact picker, a short message and a Send button, over an Omarchy wallpaper"
 ---
 
 After 15+ years of using a Mac and an iPhone, I am knee-deep in the Apple ecosystem. I never saw this as an issue until I ditched my Mac to go full-time [Omarchy](https://omarchy.org). Apple services are notorious for working only on Apple hardware, so I had to do some gymnastics to make them available on Omarchy and to my AI agents.
@@ -21,13 +19,17 @@ BlueFerry has a nice little [bar plugin](https://github.com/erikwb/omarchy-bluef
 
 ![My quick message window, with a contact picker, a short message and a Send button.](apple-services-quick-message.jpg)
 
+<figcaption>My quick message window, built around BlueFerry.</figcaption>
+
 ## Reminders
 
 I mostly switched to [Todoist](https://www.todoist.com) and [Carmine's plugin](https://github.com/crmne/omatasks) for my todos, but I still use iCloud Reminders for the convenience of Siri. Apple provides a decent but limited and slow [web app](https://www.icloud.com/reminders) for it.
 
+I used the same private API as the web app to create [my own little CLI](https://github.com/pomartel/icloud-reminders), built on top of [pyicloud](https://github.com/timlaing/pyicloud). My agents can use it to manage my reminders. I haven't needed a bar plugin yet, but that would surely be possible.
+
 ![The OmaTasks panel open under the Omarchy bar, listing today's Todoist tasks.](apple-services-omatasks.png)
 
-I used the same private API as the web app to create [my own little CLI](https://github.com/pomartel/icloud-reminders), built on top of [pyicloud](https://github.com/timlaing/pyicloud). My agents can use it to manage my reminders. I haven't needed a bar plugin yet, but that would surely be possible.
+<figcaption>Carmine's OmaTasks plugin for Todoist.</figcaption>
 
 ## Photos
 
@@ -37,6 +39,8 @@ If you want something more native, [Jankees van Woezik](https://x.com/jankeesvw)
 
 ![Omarchy iCloud Photos showing a grid of recent pictures grouped by day.](apple-services-icloud-photos.jpg)
 
+<figcaption>Jankees' iCloud Photos app for Omarchy.</figcaption>
+
 ## Continuity Camera
 
 Let's face it, laptop cameras are pretty shitty. And I don't make enough conference calls to justify buying and setting up a dedicated camera. Fortunately, the best camera I own is also right there in my pocket, and I can use it with Omarchy.
@@ -45,7 +49,7 @@ For that, you need the free [DroidCam app](https://apps.apple.com/us/app/droidca
 
 ![My iPhone webcam plugin showing a live preview with lens, zoom, focus, light and microphone controls.](apple-services-iphone-webcam.png)
 
-<figcaption>Simulated video call with an AI-generated portrait.</figcaption>
+<figcaption>My iPhone webcam plugin. Simulated video call with an AI-generated portrait.</figcaption>
 
 ## All the other stuff...
 

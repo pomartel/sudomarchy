@@ -7,9 +7,9 @@ ogImage: apple-services-blueferry.png
 ogImageAlt: "BlueFerry on Omarchy: an iMessage conversation next to the open bar panel with two unread messages"
 ---
 
-After 15+ years of using a Mac and an iPhone, I am knee-deep in the Apple ecosystem. I never saw this as an issue until I ditched my Mac to go full-time [Omarchy](https://omarchy.org). Apple services are notorious for working only on Apple hardware, so I had to do some gymnastics to make them available on Omarchy and to my AI agents.
+After 15+ years of using a Mac and an iPhone, I am knee-deep in the Apple ecosystem. I never saw this as an issue until I ditched my Mac to go full-time [Omarchy](https://omarchy.org). Apple services are notorious for working only on Apple hardware, so I had to do some gymnastics to make them available on Omarchy and to [my AI agents](/posts/a-chatgpt-dot-plugin-for-your-omarchy-bar).
 
-Below is how I use each Apple service on Omarchy and, where it makes sense, with my AI agents. Note that I didn't want to buy and configure a Mac Mini to act as a server. This would probably be the most reliable solution for full compatibility, but it adds the overhead of managing yet another machine, and I already have enough of those!
+Below is how I use each Apple service on Omarchy and, where it makes sense, with my AI agent. Note that I didn't want to buy and configure a Mac Mini to act as a server. This would probably be the most reliable solution for full compatibility, but it adds the overhead of managing yet another machine, and I already have enough of those!
 
 ## iMessage
 
@@ -21,7 +21,7 @@ BlueFerry has a nice little [bar plugin](https://github.com/erikwb/omarchy-bluef
 
 <figcaption>BlueFerry and its bar plugin, with made-up conversations.</figcaption>
 
-## Reminders
+## Reminders and todos
 
 I mostly switched to [Todoist](https://www.todoist.com) and [Carmine's plugin](https://github.com/crmne/omatasks) for my todos, but I still use iCloud Reminders for the convenience of Siri. Apple provides a decent but limited and slow [web app](https://www.icloud.com/reminders) for it.
 

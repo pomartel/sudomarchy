@@ -1,6 +1,6 @@
 ---
 title: "How to Switch to Omarchy and Keep Your Apple Services"
-description: "How I use iMessage, Reminders, Photos and my iPhone camera on Omarchy and with my AI agents, without a Mac."
+description: "How I use iMessage, Reminders, Photos and my iPhone camera on Omarchy and with my AI agent, without a Mac."
 pubDatetime: "2026-12-17"
 draft: true
 ogImage: apple-services-blueferry.png
@@ -25,7 +25,7 @@ BlueFerry has a nice little [bar plugin](https://github.com/erikwb/omarchy-bluef
 
 I mostly switched to [Todoist](https://www.todoist.com) and [Carmine's plugin](https://github.com/crmne/omatasks) for my todos, but I still use iCloud Reminders for the convenience of Siri. Apple provides a decent but limited and slow [web app](https://www.icloud.com/reminders) for it.
 
-I use the [pyicloud](https://github.com/timlaing/pyicloud) CLI, which relies on the same private API as the web app, so my agents can manage my reminders. I haven't needed a bar plugin yet, but that would surely be possible.
+I use the [pyicloud](https://github.com/timlaing/pyicloud) CLI, which relies on the same private API as the web app, so my agent can manage my reminders. I haven't needed a bar plugin yet, but that would surely be possible.
 
 ![The OmaTasks panel open under the Omarchy bar, listing today's Todoist tasks.](apple-services-omatasks.png)
 

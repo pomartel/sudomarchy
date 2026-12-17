@@ -2,7 +2,6 @@
 title: "How to Switch to Omarchy and Keep Your Apple Services"
 description: "How I use iMessage, Reminders, Photos and my iPhone camera on Omarchy and with my AI agent, without a Mac."
 pubDatetime: "2026-12-17"
-draft: true
 ogImage: apple-services-blueferry.png
 ogImageAlt: "BlueFerry on Omarchy: an iMessage conversation next to the open bar panel with two unread messages"
 ---
@@ -33,7 +32,7 @@ I use the [pyicloud](https://github.com/timlaing/pyicloud) CLI, which relies on 
 
 ## Photos
 
-Apple also provides a decent [web app for Photos](https://www.icloud.com/photos). It "just works" for my needs, but most of the time I use my phone to manage and view my photos.
+Apple also provides a decent [web app for Photos](https://www.icloud.com/photos). It "just works" for my needs and most of the time I use my phone to manage and view my photos.
 
 If you want something more native, [Jankees van Woezik](https://x.com/jankeesvw) made a great [iCloud Photos app for Omarchy](https://github.com/jankeesvw/omarchy-icloud-photos) you should try. It shows the last month of your library, not the whole thing.
 
@@ -51,16 +50,12 @@ For that, you need the free [DroidCam app](https://apps.apple.com/us/app/droidca
 
 <figcaption>My iPhone webcam plugin. Simulated video call with an AI-generated portrait.</figcaption>
 
-## AirDrop
+## The other stuff...
 
-To send files between my iPhone and my computer, I replaced AirDrop with [Tailscale](https://tailscale.com) and its [Taildrop](https://tailscale.com/docs/features/taildrop) feature. On the iPhone, I pick Tailscale in the share sheet and choose my computer. The file lands in my Downloads folder and Omarchy shows a notification.
+I was never a big user of Notes and quickly switched to [Obsidian](https://obsidian.md). I also never used Apple Mail or Calendar so this wasn't an issue switching to Omarchy. If you use any of these services, the [pyicloud](https://github.com/timlaing/pyicloud) CLI mentioned above can be an interesting solution.
 
-You can install Tailscale from the Omarchy menu under **Install → Service → Tailscale**, which also sets up receiving files. You'll need the Tailscale app on your iPhone and **Send Files** turned on in your Tailscale settings. The main limitation is that Taildrop only works between your own devices, so you can't use it to send a file to a friend.
+To send files between my iPhone and computer, I replaced AirDrop with [Tailscale](https://tailscale.com) and its [Taildrop](https://tailscale.com/docs/features/taildrop) feature.
 
-## All the other stuff...
+If you have AirPlay speakers, I also wrote about [how to stream audio to them from Omarchy](/posts/stream-audio-to-airplay).
 
-I was never a big user of Notes and quickly switched to [Obsidian](https://obsidian.md). I also use Gmail and Google Calendar, so emails and calendars weren't an issue for me switching to Omarchy. If you use Apple's Notes, Mail or Calendar, the [pyicloud](https://github.com/timlaing/pyicloud) CLI mentioned above can be an interesting solution.
-
-And if you have AirPlay speakers, I also wrote about [how to stream audio to them from Omarchy](/posts/stream-audio-to-airplay).
-
-What else keeps you from making the switch to Omarchy full-time? How have you replaced or adapted the Apple services you use every day to fit your Omarchy and AI workflows?
+What keeps you from making the switch to Omarchy full-time? How have you replaced or adapted the Apple services you use every day to fit your Omarchy and AI workflows?

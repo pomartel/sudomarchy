@@ -17,7 +17,7 @@ Below is how I use each Apple service on Omarchy and with AI. Note that I didn't
 
 This was the trickiest of them all! Almost all solutions require a Mac acting as a relay for your messages. I recently discovered [BlueFerry](https://github.com/erikwb/blueferry), which makes your messages available on Linux. The only catch is that your iPhone needs to be connected through Bluetooth. Since my phone is always in my pocket and auto-connects to the computer, this is really not much of an issue.
 
-BlueFerry has a nice little [bar plugin](https://github.com/erikwb/omarchy-blueferry) and its own CLI, so your agents can send and receive messages on your behalf. I also created my own little private plugin around it to send quick messages to my most frequent contacts.
+BlueFerry has a nice little [bar plugin](https://github.com/erikwb/omarchy-blueferry) and its own CLI, so your agents can send and receive messages on your behalf. I also created my own little quick message window around it to text my most frequent contacts.
 
 ![My quick message window, with a contact picker, a short message and a Send button.](apple-services-quick-message.jpg)
 

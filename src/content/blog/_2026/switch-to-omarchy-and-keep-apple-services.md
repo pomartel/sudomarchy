@@ -29,7 +29,7 @@ I used the same private API as the web app to create [my own little CLI](https:/
 
 ## Photos
 
-Apple also provides a decent [web app for Photos](https://www.icloud.com/photos). It "just works" for my needs, but most of the time I just use my phone to manage and view my photos.
+Apple also provides a decent [web app for Photos](https://www.icloud.com/photos). It "just works" for my needs, and most of the time I use my phone to manage and view my photos.
 
 If you want something more native, [Jankees van Woezik](https://x.com/jankeesvw) made a great [iCloud Photos app for Omarchy](https://github.com/jankeesvw/omarchy-icloud-photos) you should try.
 

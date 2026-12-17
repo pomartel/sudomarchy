@@ -9,11 +9,11 @@ ogImageAlt: "BlueFerry on Omarchy: an iMessage conversation next to the open bar
 
 After 15+ years of using a Mac and an iPhone, I am knee-deep in the Apple ecosystem. I never saw this as an issue until I ditched my Mac to go full-time [Omarchy](https://omarchy.org). Apple services are notorious for working only on Apple hardware, so I had to do some gymnastics to make them available on Omarchy and to my AI agents.
 
-Below is how I use each Apple service on Omarchy and with AI. Note that I didn't want to buy and configure a Mac Mini to act as a server. This would probably be the most reliable solution for full compatibility, but it adds the overhead of managing yet another machine, and I already have enough of those!
+Below is how I use each Apple service on Omarchy and, where it makes sense, with my AI agents. Note that I didn't want to buy and configure a Mac Mini to act as a server. This would probably be the most reliable solution for full compatibility, but it adds the overhead of managing yet another machine, and I already have enough of those!
 
 ## iMessage
 
-This was the trickiest of them all! Almost all solutions require a Mac acting as a relay for your messages. I recently discovered [BlueFerry](https://github.com/erikwb/blueferry), which makes your messages available on Linux. The only catch is that your iPhone needs to be connected through Bluetooth. Since my phone is always in my pocket and auto-connects to the computer, this is really not much of an issue.
+This was the trickiest of them all! Almost all solutions require a Mac acting as a relay for your messages. I recently discovered [BlueFerry](https://github.com/erikwb/blueferry), which makes your messages available on Linux. The main drawback is that your iPhone needs to be connected through Bluetooth. Since my phone is always in my pocket and auto-connects to the computer, this is really not much of an issue.
 
 BlueFerry has a nice little [bar plugin](https://github.com/erikwb/omarchy-blueferry) and its own CLI, so your agents can send and receive messages on your behalf. I also created my own little quick message window around it to text my most frequent contacts.
 
@@ -33,9 +33,9 @@ I use the [pyicloud](https://github.com/timlaing/pyicloud) CLI, which relies on 
 
 ## Photos
 
-Apple also provides a decent [web app for Photos](https://www.icloud.com/photos). It "just works" for my needs, and most of the time I use my phone to manage and view my photos.
+Apple also provides a decent [web app for Photos](https://www.icloud.com/photos). It "just works" for my needs, but most of the time I use my phone to manage and view my photos.
 
-If you want something more native, [Jankees van Woezik](https://x.com/jankeesvw) made a great [iCloud Photos app for Omarchy](https://github.com/jankeesvw/omarchy-icloud-photos) you should try.
+If you want something more native, [Jankees van Woezik](https://x.com/jankeesvw) made a great [iCloud Photos app for Omarchy](https://github.com/jankeesvw/omarchy-icloud-photos) you should try. It shows the last month of your library, not the whole thing.
 
 ![Omarchy iCloud Photos showing a grid of recent pictures grouped by day.](apple-services-icloud-photos.jpg)
 
@@ -45,7 +45,7 @@ If you want something more native, [Jankees van Woezik](https://x.com/jankeesvw)
 
 Let's face it, laptop cameras are pretty shitty. And I don't make enough conference calls to justify buying and setting up a dedicated camera. Fortunately, the best camera I own is also right there in my pocket, and I can use it with Omarchy.
 
-For that, you need the free [DroidCam app](https://apps.apple.com/us/app/droidcam-wireless-webcam/id1510258102) installed on the iPhone. There is also a [DroidCam Linux client](https://droidcam.app/linux/) you can install, but the UI is limited and not quite polished. So I made [my own plugin](https://github.com/pomartel/omarchy-iphone-webcam). Connect the iPhone to the computer through USB, open DroidCam, and the camera preview opens automatically in the bar.
+For that, you need the free [DroidCam app](https://apps.apple.com/us/app/droidcam-wireless-webcam/id1510258102) installed on the iPhone. There is also a [DroidCam Linux client](https://droidcam.app/linux/) you can install, but the UI is limited and not quite polished. So I made [my own plugin](https://github.com/pomartel/omarchy-iphone-webcam). Connect the iPhone to the computer through USB, open the DroidCam app on the iPhone, and the camera preview opens automatically in the Omarchy bar.
 
 ![My iPhone webcam plugin showing a live preview with lens, zoom, focus, light and microphone controls.](apple-services-iphone-webcam.png)
 
@@ -53,6 +53,6 @@ For that, you need the free [DroidCam app](https://apps.apple.com/us/app/droidca
 
 ## All the other stuff...
 
-I was never a big user of Notes and quickly switched to [Obsidian](https://obsidian.md). I also use Gmail and Google Calendar, so those weren't an issue for me on Omarchy.
+I was never a big user of Notes and quickly switched to [Obsidian](https://obsidian.md). I also use Gmail and Google Calendar, so emails and calendars weren't an issue for me switching to Omarchy. If you use Apple's Notes, Mail or Calendar, the [pyicloud](https://github.com/timlaing/pyicloud) CLI mentioned above can be an interesting solution.
 
 What else keeps you from making the switch to Omarchy full-time? How have you replaced or adapted the Apple services you use every day to fit your Omarchy and AI workflows?

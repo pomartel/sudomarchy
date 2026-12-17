@@ -19,6 +19,8 @@ This was the trickiest of them all! Almost all solutions require a Mac acting as
 
 BlueFerry has a nice little [bar plugin](https://github.com/erikwb/omarchy-blueferry) and its own CLI, so your agents can send and receive messages on your behalf. I also created my own little private plugin around it to send quick messages to my most frequent contacts.
 
+![My quick message window, with a contact picker, a short message and a Send button.](apple-services-quick-message.jpg)
+
 ## Reminders
 
 I mostly switched to [Todoist](https://www.todoist.com) and [Carmine's plugin](https://github.com/crmne/omatasks) for my todos, but I still use iCloud Reminders for the convenience of Siri. Apple provides a decent but limited and slow [web app](https://www.icloud.com/reminders) for it.

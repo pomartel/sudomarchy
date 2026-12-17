@@ -51,6 +51,12 @@ For that, you need the free [DroidCam app](https://apps.apple.com/us/app/droidca
 
 <figcaption>My iPhone webcam plugin. Simulated video call with an AI-generated portrait.</figcaption>
 
+## AirDrop
+
+To send files between my iPhone and my computer, I replaced AirDrop with [Tailscale](https://tailscale.com) and its [Taildrop](https://tailscale.com/docs/features/taildrop) feature. On the iPhone, I pick Tailscale in the share sheet and choose my computer. The file lands in my Downloads folder and Omarchy shows a notification.
+
+You can install Tailscale from the Omarchy menu under **Install → Service → Tailscale**, which also sets up receiving files. You'll need the Tailscale app on your iPhone and **Send Files** turned on in your Tailscale settings. The main limitation is that Taildrop only works between your own devices, so you can't use it to send a file to a friend.
+
 ## All the other stuff...
 
 I was never a big user of Notes and quickly switched to [Obsidian](https://obsidian.md). I also use Gmail and Google Calendar, so emails and calendars weren't an issue for me switching to Omarchy. If you use Apple's Notes, Mail or Calendar, the [pyicloud](https://github.com/timlaing/pyicloud) CLI mentioned above can be an interesting solution.
